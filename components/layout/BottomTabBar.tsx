@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import { useState, useEffect } from "react";
 import { scheduleIdle } from "@/lib/utils/idle";
 
+// git test
 const tabs = [
   { href: "/ledger/daily", icon: BookOpen, label: "가계부", match: "/ledger" },
   { href: "/statistics", icon: BarChart2, label: "통계", match: "/statistics" },
